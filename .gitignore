@@ -1,0 +1,13 @@
+# Large sequencing and alignment files - never commit data to Git
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.vcf.gz
+
+# SSH keys - never commit secrets
+id_*
+
+# Python cache files
+__pycache__/
